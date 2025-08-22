@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Doggo Viewer</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <!-- Navbar  -->
+        <nav class="navbar">
+            <a href="#" class="logo">Ultimate<span>Dog</span>Viewer</a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="website">
+        <div class="container" id="home">
+
+            <h1 style="color:crimson">Doggo Viewer 🐾</h1><br><br>
+
+            <div class="control">
+
+                <select id="breed-select">
+
+                    <option value="random">Random Breed </option>
+                </select>
+
+                <button id="fetch-btn">Fetch New Dog</button><br><br>
+            </div>
+
+
+            <div class="loading" id="loading">Loading......</div>
+
+            <div class="error" id="error"></div>
+
+            <div class="dog-container">
+
+                <div class="image-wrapper" id="image-wrapper">
+
+                    <img id="dog-image" src="" alt="Random dog">
+
+                </div>
+
+                <p id="breed-name"></p>
+            </div>
+        </div>
+
+
+        <!-- Login Form Section  -->
+        <div class="details">
+
+            <section class="login" id="contact" style="margin-top:70px;">
+                <p style="text-align:center ; font-size:70px  ; font-weight:bold ;color:red">Enter Details</p><br><br>
+                <form action="#" method="post">
+
+                    <!-- First Name  -->
+                    <label for="Name"><b>Name : &ensp;&ensp;&ensp;</b></label>
+                    <input type="text" id="name" name="Name" required placeholder=" Name"><br><br>
+
+                    <!-- Email -->
+                    <label for="email"><b>Email : &ensp;&ensp;&ensp;&ensp;</b></label>
+                    <input type="email" id="email" name="Email" required placeholder="@gmail.com"><br><br>
+
+                    <!-- Password -->
+                    <label for="password"><b>Password :&ensp;</b></label>
+                    <input type="password" id="password" name="Password" required
+                        placeholder="Your Password"><br><br><br>
+                    <!-- Submit Button -->
+                    <input type="submit" value="Submit" class="submit"><br><br><br>
+
+                </form>
+            </section>
+        </div>
+    </div>
+
+    <footer id="about">
+        <div class="footerContent">
+            <div class="footerColumn">
+                <p style="font-size:24px; font-weight:bold">About Ultimate Dog Viewer</p>
+                <p style=" margin-bottom:10px;">Premium dog image viewer that brings you the best canine
+                    photography from around the world.</p>
+            </div>
+            <hr><br>
+            <div class="copyright">
+                &copy; 2023 Ultimate Dog Viewer. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
